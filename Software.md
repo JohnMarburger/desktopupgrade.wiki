@@ -1,0 +1,2 @@
+# Operating System
+Ubuntu 18.04.3 LTS was selected so in case I am not able to work on the machine for a while I don't have to worry about no support.  This was flashed onto a USB drive(32Gb) using a program called Etcher.  Then it was installed to the 1 Terabyte hard drive.
